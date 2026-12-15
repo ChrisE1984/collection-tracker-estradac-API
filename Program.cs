@@ -20,7 +20,7 @@ builder.Services.AddCors(options =>
 {
     options.AddPolicy("Frontend", policy =>
     {
-        policy.WithOrigins("https://localhost:3000")
+        policy.WithOrigins("https://localhost:3000", "estradaccollectionapi-hnahcadcfmfxb6d2.westus3-01.azurewebsites.net")
               .AllowAnyMethod()
               .AllowAnyHeader();
     });

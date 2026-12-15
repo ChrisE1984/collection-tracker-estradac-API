@@ -31,7 +31,7 @@ namespace collection_tracker_estradac.Controllers
             }
             return Ok(comic);
         }
-        [HttpPost("AddComic")]
+        [HttpPost("Add")]
         public async Task<ActionResult> Create ([FromBody] CreateComicDto dto)
         {
             ComicResponseDto? comic = await _services.CreateAsync(dto);
