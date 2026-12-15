@@ -1,0 +1,6 @@
+@collection_tracker_estradac_HostAddress = http://localhost:5096
+
+GET {{collection_tracker_estradac_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
