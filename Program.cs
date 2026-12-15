@@ -1,5 +1,7 @@
 using Microsoft.EntityFrameworkCore;
+using collection_tracker_estradac.Services;
 using collection_tracker_estradac.Data;
+using collection_tracker_estradac.Repositories;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -10,6 +12,9 @@ builder.Services.AddControllers();
 builder.Services.AddOpenApi();
 
 builder.Services.AddDbContext<AppDbContext>(options => options.UseSqlServer(builder.Configuration.GetConnectionString("DefaultConnection")));
+
+builder.Services.AddScoped<IComicsServices, ComicsServices>();
+builder.Services.AddScoped<IComicsRepository, ComicsRepository>();
 
 builder.Services.AddCors(options =>
 {
