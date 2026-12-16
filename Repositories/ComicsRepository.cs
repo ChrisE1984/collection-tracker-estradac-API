@@ -22,7 +22,7 @@ namespace collection_tracker_estradac.Repositories
 
         public async Task<Comics?> GetByIdAsync(int id)
         {
-            return await _db.Comics.FindAsync();
+            return await _db.Comics.FindAsync(id);
         }
         public async Task<Comics> AddAsync(Comics comic)
         {
