@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("collection-tracker-estradac")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1a11033faed0547ef627d8e20160f2cb81cf981b")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+2b51411f38548c9a6132f4b1434a371565b30710")]
 [assembly: System.Reflection.AssemblyProductAttribute("collection-tracker-estradac")]
 [assembly: System.Reflection.AssemblyTitleAttribute("collection-tracker-estradac")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
